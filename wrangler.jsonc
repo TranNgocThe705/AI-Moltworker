@@ -3,6 +3,9 @@
 	"name": "moltbot-sandbox",
 	"main": "src/index.ts",
 	"compatibility_date": "2025-05-06",
+	"vars": {
+		"ANTHROPIC_BASE_URL": "https://gateway.ai.cloudflare.com/v1/785bb897069afaa4cb6340fbac14af3f/my-gatewayx/compat"
+	},
 	"compatibility_flags": [
 		"nodejs_compat"
 	],
